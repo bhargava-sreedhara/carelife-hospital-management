@@ -92,10 +92,11 @@ npm run dev
 The client expects the API at the URL configured in the project, so make sure the server is running.
 
 ## Notes
-- Create an Admin account and /admin-login, use the credentials to login to the Admin Dashboard.
+- Create an Admin account at /admin-login, use the credentials to login to the Admin Dashboard.
 
 ## Author
-
 **Bhargavarama Sreedhara**
 Full Stack Developer (MERN, Laravel, Angular, MySQL)
-GitHub: https://github.com/bhargava-sreedhara
+
+## GitHub:
+https://github.com/bhargava-sreedhara
