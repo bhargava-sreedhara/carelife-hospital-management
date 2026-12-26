@@ -61,6 +61,7 @@ hms-hospital-management/
 ### 1. Clone the repository
 
 git clone https://github.com/bhargava-sreedhara/hms-hospital-management.git
+
 cd hms-hospital-management
 
 ### 2. Set up the server
