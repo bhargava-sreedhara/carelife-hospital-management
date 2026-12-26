@@ -91,7 +91,7 @@ npm start
 
 ### 3. Set up the client
 
-cd ../client
+cd ../client/hms
 npm install
 
 npm run dev
