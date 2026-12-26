@@ -72,10 +72,15 @@ npm install
 Create a `.env` file in the `server` folder. Use `.env.example` as a template:
 
 PORT=9002
+
 JWT_SECRET=JWT SECRET
+
 MONGODB_URI=Mongo DB URI
+
 CLOUDINARY_CLOUD_NAME=Cloudinary Cloud Name
+
 CLOUDINARY_API_KEY=Cloudinary API Key
+
 CLOUDINARY_API_SECRET=Cloudinary API Secret
 
 Start the server:
