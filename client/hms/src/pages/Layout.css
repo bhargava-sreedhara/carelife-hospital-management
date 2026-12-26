@@ -1,0 +1,28 @@
+/* Container Layout Matrix */
+
+.app-container {
+  display: flex;
+  width: 100%;
+}
+
+/* Right Side Parent Wrapper */
+.main-wrapper {
+  flex: 1;
+  margin-left: 250px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.panel-title {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: #1a1a2e;
+}
+
+/* Adjusted Main Content Panel */
+.main-content {
+  flex: 1;
+  padding: 40px;
+  background-color: #f7f9fc;
+}

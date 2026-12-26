@@ -1,0 +1,68 @@
+
+/* Sticky Top Header Bar Styling */
+.top-header {
+  height: 70px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+/* Horizontal Header Menu Layout */
+.header-menu {
+  height: 100%; /* Spans full height of header to baseline align borders */
+  margin-left: auto; /* 🚀 Pushes this element and everything after it to the right */
+  margin-right: 20px;
+}
+
+.header-menu ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  gap: 30px; /* Spacing between horizontal links */
+}
+
+.header-menu li {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+/* Horizontal Link Elements Styling */
+.menu-link {
+  text-decoration: none;
+  color: #64748b;
+  font-weight: 500;
+  font-size: 0.95rem;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 4px;
+  border-bottom: 3px solid transparent; /* Keeps shifting minimal on hover */
+  transition: all 0.2s ease;
+}
+
+.menu-link:hover {
+  color: #1a1a2e;
+}
+
+/* Active Highlight for Horizontal Menu */
+.menu-link.active {
+  color: #00adb5;
+  border-bottom-color: #00adb5; /* Creates a clean bottom underline tracking tab state */
+}
+
+.logoutBtn
+{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
