@@ -93,6 +93,7 @@ npm start
 
 cd ../client
 npm install
+
 npm run dev
 
 The client expects the API at the URL configured in the project, so make sure the server is running.
