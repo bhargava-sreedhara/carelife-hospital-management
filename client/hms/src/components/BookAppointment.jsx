@@ -8,7 +8,7 @@ import './Components.css';
 import SearchDropdown from "../components/SearchDropdown";
 
 
-const BookAppointment = () => {
+const BookAppointment = ({apiUrl}) => {
   const [appointment,setAppointment] = useState({
     tid: "", did: "", name: "", email :"", phone:"", subject:"",message: "" });
     const [selectedTreatmentId, setSelectedTreatmentId] = useState('');
@@ -234,7 +234,7 @@ const BookAppointment = () => {
 
                       <SearchDropdown 
                                   label="T.Name"
-                                  apiUrl="http://localhost:9002/treatment"
+                                  apiUrl={`${apiUrl}/treatment`}
                                   displayKey="treatmentname"
                                   ref={treatmentDropdownRef}
                                   selWidth='280px'
@@ -247,7 +247,7 @@ const BookAppointment = () => {
 
                       <SearchDropdown 
                                   label="D.Name"
-                                  apiUrl="http://localhost:9002/doctor"
+                                  apiUrl={`${apiUrl}/doctor`}
                                   displayKey="doctorname"
                                   ref={doctorDropdownRef}
                                   selWidth='280px'

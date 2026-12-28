@@ -19,6 +19,8 @@ import Blog from './Admin-Dashboard/Blog';
 import Blogs from './components/Blogs';
 import DeleteBlogs from './Admin-Dashboard/DeleteBlogs';
 
+import { BASE_API_URL } from './config/api-client';
+
 const Routing = () => {
   return (
       <Routes>
@@ -28,7 +30,7 @@ const Routing = () => {
         <Route path="/about-us" element={<About />} />
         <Route path="/treatments" element={<Treatments />} />
         <Route path="/treatment-detail/:treatment_id" element={<TreatmentDetail />} />
-        <Route path="/book-appointment" element={<BookAppointment />} />
+        <Route path="/book-appointment" element={<BookAppointment apiUrl={BASE_API_URL} />} />
         <Route path="/blog" element={<Blogs />} />
         <Route path="/contact-us" element={<ContactUs />} />
 
