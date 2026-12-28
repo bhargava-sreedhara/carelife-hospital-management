@@ -7,7 +7,7 @@ import { getDoctor, doctorSave, doctorUpdate } from "../service/doctorService";
 import './dashboard.css';
 import SearchDropdown from "../components/SearchDropdown";
 
-const Doctor = () => {
+const Doctor = ({apiUrl}) => {
   const [doctor,setDoctor] = useState({
     tid: "", experience: "", qualifications: "", doctorname:"" , email :"", phone:"", address:"" });
     const [selectedTreatmentId, setSelectedTreatmentId] = useState('');
@@ -197,7 +197,7 @@ const Doctor = () => {
 
                       <SearchDropdown 
                                   label="T.Name"
-                                  apiUrl="http://localhost:9002/treatment"
+                                  apiUrl={`${apiUrl}/doctor`}
                                   displayKey="treatmentname"
                                   ref={treatmentDropdownRef}
                                   selWidth='260px'
