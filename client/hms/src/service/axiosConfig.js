@@ -1,11 +1,11 @@
 
 import axios from 'axios';
 
-export const BASE_API_URL = "http://localhost:9002";
+export const BASE_ADMIN_API_URL = "http://localhost:9002";
 
 // 1. Create an instance with your base backend URL
 const api = axios.create({
-    baseURL: BASE_API_URL, // Change to your backend URL
+    baseURL: BASE_ADMIN_API_URL, // Change to your backend URL
     headers: {
         'Content-Type': 'application/json',
     }

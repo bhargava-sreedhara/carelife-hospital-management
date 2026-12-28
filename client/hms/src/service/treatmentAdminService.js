@@ -1,8 +1,8 @@
 
 import api from './axiosConfig.js';
-import { BASE_API_URL } from './axiosConfig.js';
+import { BASE_ADMIN_API_URL } from './axiosConfig.js';
 
-const apiUrl = BASE_API_URL + "/admin/treatmentCRUD";
+const apiUrl = BASE_ADMIN_API_URL + "/admin/treatmentCRUD";
 
 export const getTreatment = async (treatment_id) => {
     try

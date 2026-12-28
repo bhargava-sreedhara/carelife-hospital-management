@@ -1,7 +1,7 @@
 
 import axios from 'axios';
 
-const BASE_API_URL = "http://localhost:9002";
+import { BASE_API_URL } from "../config/api-client";
 
 const apiUrl = BASE_API_URL + "/treatment";
 
