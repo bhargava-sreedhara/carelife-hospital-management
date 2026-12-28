@@ -48,10 +48,10 @@ const Routing = () => {
 
                 {/* Nested Child Routes */}
                     <Route path='add-treatment' element={<AddTreatment />} />
-                    <Route path='add-doctor' element={<Doctor />} />
+                    <Route path='add-doctor' element={<Doctor apiUrl={BASE_API_URL} />} />
                     <Route path='add-blog' element={<Blog />} />
                     <Route path='edit-treatment/:treatment_id' element={<AddTreatment />} />
-                    <Route path='edit-doctor/:doctor_id' element={<Doctor />} />
+                    <Route path='edit-doctor/:doctor_id' element={<Doctor apiUrl={BASE_API_URL} />} />
                     <Route path='delete-treatment' element={<DeleteTreatments />} />
                     <Route path='delete-doctor' element={<DeleteDoctors />} />
                     <Route path='delete-blog' element={<DeleteBlogs />} />

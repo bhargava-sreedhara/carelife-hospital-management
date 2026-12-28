@@ -197,7 +197,7 @@ const Doctor = ({apiUrl}) => {
 
                       <SearchDropdown 
                                   label="T.Name"
-                                  apiUrl={`${apiUrl}/doctor`}
+                                  apiUrl={`${apiUrl}/treatment`}
                                   displayKey="treatmentname"
                                   ref={treatmentDropdownRef}
                                   selWidth='260px'
