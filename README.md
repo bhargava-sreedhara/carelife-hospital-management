@@ -3,7 +3,8 @@
 
 A full-stack MERN web portal for a multispeciality hospital. Patients can browse treatments and doctors and book appointments online. Administrators manage treatments, doctors and blogs through a secured dashboard.
 
-**Live demo:** https://carelife-hospital-management-gold.vercel.app/
+**Live URL:** https://carelife-hospital-management-gold.vercel.app/
+
 **Admin login:** https://carelife-hospital-management-gold.vercel.app/admin-login
 
 > **The backend runs on a free Render instance, which sleeps when idle. The first request after a quiet period can take 50 seconds or more, so please allow it time to wake up.**
