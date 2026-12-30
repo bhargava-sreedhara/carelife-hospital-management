@@ -1,7 +1,9 @@
 
-# HMS - Hospital Management System
+# CareLife - Hospital Management System
 
 A full-stack MERN web portal for a multispeciality hospital. Patients can browse treatments and doctors and book appointments online. Administrators manage treatments, doctors and blogs through a secured dashboard.
+
+> **The backend runs on a free Render instance, which sleeps when idle. The first request after a quiet period can take 50 seconds or more, so please allow it time to wake up.**
 
 ## Features
 
@@ -60,7 +62,7 @@ hms-hospital-management/
 
 ### 1. Clone the repository
 
-git clone https://github.com/bhargava-sreedhara/hms-hospital-management.git
+git clone https://github.com/bhargava-sreedhara/carelife-hospital-management.git
 
 cd hms-hospital-management
 
