@@ -57,19 +57,19 @@ A full-stack MERN web portal for a multispeciality hospital. Patients can browse
 
 ## Screenshots
 
-## Home
+### Home
 <img src="screenshots/carelife-home.png" alt="CareLife Home" width="650" />
 
-## Treatments View
+### Treatments View
 <img src="screenshots/carelife-treatments-view.png" alt="Treatments View" width="650" />
 
-## Book Appointment View
+### Book Appointment View
 <img src="screenshots/carelife-book-appointment-view.png" alt="Book Appointment View" width="650" />
 
-## CareLife Admin Login
+### Admin Login
 <img src="screenshots/carelife-admin-login.png" alt="CareLife Admin Login" width="650" />
 
-## CareLife Admin Add Treatment View
+### Admin Add Treatment View
 <img src="screenshots/carelife-add-treatment.png" alt="Admin Add Treatment View" width="650" />
 
 ## Project Structure
@@ -90,17 +90,21 @@ carelife-hospital-management/
 
 ### 1. Clone the repository
 
+```bash
 git clone https://github.com/bhargava-sreedhara/carelife-hospital-management.git
-
-cd hms-hospital-management
+cd carelife-hospital-management
+```
 
 ### 2. Set up the server
 
+```bash
 cd server
 npm install
+```
 
-Create a `.env` file in the `server` folder. Use `.env.example` as a template:
+Create a `.env` file in the `server` folder:
 
+```env
 PORT=9002
 
 JWT_SECRET=JWT SECRET
@@ -112,21 +116,23 @@ CLOUDINARY_CLOUD_NAME=Cloudinary Cloud Name
 CLOUDINARY_API_KEY=Cloudinary API Key
 
 CLOUDINARY_API_SECRET=Cloudinary API Secret
+```
 
-Start the server:
+Start the server (the `start` script runs `nodemon server.js`):
 
+```bash
 npm start
-
-( start set to be nodemon server.js )
+```
 
 ### 3. Set up the client
 
+```bash
 cd ../client/hms
 npm install
-
 npm run dev
+```
 
-The client expects the API at the URL configured in the project, so make sure the server is running.
+The client expects the API at the URL configured in the project (`VITE_BASE_API_URL`), so make sure the server is running.
 
 ## Deployment Notes
 
@@ -135,7 +141,9 @@ The client expects the API at the URL configured in the project, so make sure th
 - **MongoDB Atlas:** allow the Render service through the Network Access list.
 
 ## Notes
-- Create an Admin account at /admin-login, use the credentials to login to the Admin Dashboard.
+
+- Create an Admin account at `https://carelife-hospital-management-gold.vercel.app/admin-login`, then use those credentials to log in to the Admin Dashboard.
+- Never commit `.env` files or real credentials.
 
 ## Author
 
@@ -143,6 +151,4 @@ The client expects the API at the URL configured in the project, so make sure th
 
 Full Stack Developer (MERN, Laravel, Angular, MySQL)
 
-## GitHub:
-
-https://github.com/bhargava-sreedhara
+GitHub: https://github.com/bhargava-sreedhara
