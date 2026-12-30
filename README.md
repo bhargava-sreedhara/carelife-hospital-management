@@ -3,6 +3,9 @@
 
 A full-stack MERN web portal for a multispeciality hospital. Patients can browse treatments and doctors and book appointments online. Administrators manage treatments, doctors and blogs through a secured dashboard.
 
+**Live demo:** https://carelife-hospital-management-gold.vercel.app/
+**Admin login:** https://carelife-hospital-management-gold.vercel.app/admin-login
+
 > **The backend runs on a free Render instance, which sleeps when idle. The first request after a quiet period can take 50 seconds or more, so please allow it time to wake up.**
 
 ## Features
@@ -46,12 +49,36 @@ A full-stack MERN web portal for a multispeciality hospital. Patients can browse
 - Multer and Cloudinary (multer-storage-cloudinary) for image uploads
 - CORS, dotenv, nodemon
 
+**Deployment**
+- Frontend on Vercel (root directory: `client`)
+- Backend on Render (root directory: `server`)
+- Database on MongoDB Atlas
+
+## Screenshots
+
+## Home
+<img src="screenshots/carelife-home.png" alt="CareLife Home" width="650" />
+
+## Treatments View
+<img src="screenshots/carelife-treatments-view.png" alt="Treatments View" width="650" />
+
+## Book Appointment View
+<img src="screenshots/carelife-book-appointment-view.png" alt="Book Appointment View" width="650" />
+
+## CareLife Admin Login
+<img src="screenshots/carelife-admin-login.png" alt="CareLife Admin Login" width="650" />
+
+## CareLife Admin Add Treatment View
+<img src="screenshots/carelife-add-treatment.png" alt="Admin Add Treatment View" width="650" />
+
 ## Project Structure
 
-hms-hospital-management/
+```
+carelife-hospital-management/
   client/    React frontend
   server/    Express API and MongoDB models
   .gitignore
+```
 
 ## Getting Started
 
@@ -100,12 +127,21 @@ npm run dev
 
 The client expects the API at the URL configured in the project, so make sure the server is running.
 
+## Deployment Notes
+
+- **Vercel:** set the Root Directory to `client` and add `VITE_BASE_API_URL` pointing to the Render URL. Redeploy after changing it, because Vite reads these values at build time.
+- **Render:** set the Root Directory to `server`, use `npm install` as the build command and `node server.js` as the start command, and add the server environment variables.
+- **MongoDB Atlas:** allow the Render service through the Network Access list.
+
 ## Notes
 - Create an Admin account at /admin-login, use the credentials to login to the Admin Dashboard.
 
 ## Author
+
 **Bhargavarama Sreedhara**
+
 Full Stack Developer (MERN, Laravel, Angular, MySQL)
 
 ## GitHub:
+
 https://github.com/bhargava-sreedhara
