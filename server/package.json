@@ -1,7 +1,7 @@
 {
   "name": "surgyserver",
   "version": "1.0.0",
-  "description": "SurgyLife",
+  "description": "CareLife",
   "main": "server.js",
   "type": "module",
   "scripts": {

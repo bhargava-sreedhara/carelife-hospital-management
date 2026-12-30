@@ -15,7 +15,7 @@ export default function SidebarNavigation() {
   return (
     <aside className="sidebar">
       <div className="sidebar-logo">
-        <img src='/logo1.png' alt='SurgyLife' />
+        <img src='/logo1.png' alt='CareLife' />
       </div>
       
       <nav className="sidebar-nav">

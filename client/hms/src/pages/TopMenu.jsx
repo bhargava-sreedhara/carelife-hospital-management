@@ -15,7 +15,7 @@ const TopMenu = () => {
             <header className="top-header">
 
             <div>
-                <img src='/logo2.png' alt='SurgyLife' />
+                <img src='/logo2.png' alt='CareLife' />
             </div>
 
             {/* New Horizontal Menu Section */}
